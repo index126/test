@@ -1,5 +1,5 @@
 //Show_Featured (true/false)
-true
+false
 
 //Featured Comment
 Featured Game
